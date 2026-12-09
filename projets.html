@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css"/>
+
+    <title>Projets - Emma Albert</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar md:navbar-expand">
+            <div class="container-fluid d-flex justify-content-between">
+                <a class="navbar-brand" href="index.html">Emma Albert</a>
+                <div>
+                    <button
+                        class="btn-icon navbar-toggler"
+                        type="button"
+                        data-bs-toggle="drawer"
+                        data-bs-target="#navbarDrawer"
+                        aria-controls="navbarDrawer"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                        <div class="drawer-header">
+                            <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                        </div>
+                        <div class="drawer-body">
+                            <ul class="nav navbar-nav">
+                                <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                                <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                            </ul>
+                        </div>
+                    </dialog>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="bande">
+        <div class="bande-jaune"></div>
+        <div class="bande-mandarine"></div>
+        <div class="bande-orange"></div>
+        <div class="bande-rose"></div>
+    </div>
+
+    <main class="container my-8">
+        <h1 class="text-center">Voici mes projets</h1>
+
+        <section class="projets row">
+            <article class="col-12 my-3 d-flex">
+                <div class="projet vedette p-8">
+                    <h2>Projet final : déployer un site</h2>
+                    <p>
+                    Le projet qui réunit tout le module, en équipe. Nous travaillons
+                    comme une vraie équipe de développement sur GitHub (issues,
+                    branches, pull requests relues), puis nous déployons le site sur
+                    notre serveur Linux, dans un conteneur Docker. Deux scripts écrits
+                    par l'équipe : deploy.sh met le site à jour en une commande,
+                    stats.sh analyse sa fréquentation.
+                    </p>
+                    <p class="technos">GitHub - Linux Ubuntu - Bash - Docker</p>
+                    <a href="#">Voir le projet</a>
+                </div>
+            </article>
+
+            <article class="lg:col-4 md:col-6 col-12 my-3 d-flex">
+                <div class="projet p-8">
+                    <h2>Un serveur web sous Linux</h2>
+                    <p>
+                    J'ai installé Ubuntu sur Windows, puis configuré le serveur web
+                    nginx pour héberger le site de mon équipe. J'ai créé un nom de
+                    domaine local et écrit un script qui met le site à jour en une
+                    seule commande.
+                    </p>
+                    <p class="technos">Linux Ubuntu - nginx - Bash</p>
+                    <a href="#">Voir le projet</a>
+                </div>
+            </article>
+
+            <article class="lg:col-4 md:col-6 col-12 my-3 d-flex">
+                <div class="projet p-8">
+                    <h2>Le site dans Docker</h2>
+                    <p>
+                    J'ai mis le site de mon équipe dans un conteneur : j'ai écrit un
+                    Dockerfile, construit l'image puis lancé le conteneur pour
+                    afficher le site dans le navigateur.
+                    </p>
+                    <p class="technos">Docker - nginx - Ubuntu</p>
+                    <a href="#">Voir le projet</a>
+                </div>
+            </article>
+
+            <article class="lg:col-4 md:col-6 col-12 my-3 d-flex">
+                <div class="projet p-8">
+                    <h2>Un morpion en langage C</h2>
+                    <p>
+                    Un jeu de morpion complet, jouable dans le terminal, à deux
+                    joueurs ou contre l'ordinateur. J'ai travaillé la logique du jeu :
+                    afficher la grille, vérifier les coups et trouver le gagnant.
+                    </p>
+                    <p class="technos">Langage C - Terminal</p>
+                    <a href="#">Voir le projet</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Portfolio - Emma Albert - 2026</p>
+    </footer>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>
