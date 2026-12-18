@@ -57,12 +57,17 @@
 
         <div class="row">
             <section class="md:col-7 col-12 my-3">
-                <form class="p-8" action="#" method="get">
-                    <label for="nom">Nom</label>
-                    <input type="text" name="nom" id="nom" />
+                
+                <form class="d-flex flex-column gap-5 p-8" action="#" method="get">
+                    <div class="form-field">
+                        <label for="nom" class="form-label">Nom</label>
+                        <input type="text" name="nom" id="nom" class="form-control" />
+                    </div>
 
-                    <label for="email">Email</label>
-                    <input type="email" name="email" id="email" required />
+                    <div class="form-field">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" name="email" id="email" class="form-control" required />
+                    </div>
 
                     <p>Vous êtes</p>
                     <div class="options">
@@ -96,11 +101,14 @@
                         </div>
                     </div>
 
-                    <label for="message">Message</label>
-                    <textarea name="message" id="message" rows="4"></textarea>
+                    <div class="form-field">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea name="message" id="message" rows="4" class="form-control"></textarea>
+                    </div>
 
-                    <button type="submit">Envoyer</button>
+                    <button type="submit" class="btn-solid theme-primary align-self-end">Envoyer</button>
                 </form>
+            
             </section>
 
             <section class="md:col-5 col-12 my-3">
