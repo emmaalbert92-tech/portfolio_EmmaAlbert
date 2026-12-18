@@ -55,63 +55,71 @@
     <main class="container py-7">
         <h1 class="text-center">Voici mes projets</h1>
 
-        <section class="projets row">
-            <article class="col-12 my-3 d-flex">
-                <div class="projet vedette p-8">
-                    <h2>Projet final : déployer un site</h2>
-                    <p>
-                    Le projet qui réunit tout le module, en équipe. Nous travaillons
-                    comme une vraie équipe de développement sur GitHub (issues,
-                    branches, pull requests relues), puis nous déployons le site sur
-                    notre serveur Linux, dans un conteneur Docker. Deux scripts écrits
-                    par l'équipe : deploy.sh met le site à jour en une commande,
-                    stats.sh analyse sa fréquentation.
-                    </p>
-                    <p class="technos">GitHub - Linux Ubuntu - Bash - Docker</p>
-                    <a href="#">Voir le projet</a>
+         <section class="projets row">
+            <article class="col-12 my-3">
+                <div class="card h-100 projet vedette">
+                    <div class="card-body">
+                        <h2 class="card-title">Projet final : déployer un site</h2>
+                        <p class="card-text">
+                        Le projet qui réunit tout le module, en équipe. Nous travaillons
+                        comme une vraie équipe de développement sur GitHub (issues,
+                        branches, pull requests relues), puis nous déployons le site sur
+                        notre serveur Linux, dans un conteneur Docker. Deux scripts écrits
+                        par l'équipe : deploy.sh met le site à jour en une commande,
+                        stats.sh analyse sa fréquentation.
+                        </p>
+                        <p class="technos">GitHub - Linux Ubuntu - Bash - Docker</p>
+                        <a href="https://github.com/equipe-projet-final/projet-final" class="btn-solid theme-primary">Voir le projet</a>
+                    </div>
                 </div>
             </article>
 
-            <article class="lg:col-4 md:col-6 col-12 my-3 d-flex">
-                <div class="projet p-8">
-                    <h2>Un serveur web sous Linux</h2>
-                    <p>
-                    J'ai installé Ubuntu sur Windows, puis configuré le serveur web
-                    nginx pour héberger le site de mon équipe. J'ai créé un nom de
-                    domaine local et écrit un script qui met le site à jour en une
-                    seule commande.
-                    </p>
-                    <p class="technos">Linux Ubuntu - nginx - Bash</p>
-                    <a href="#">Voir le projet</a>
+            <article class="lg:col-4 md:col-6 col-12 my-3">
+                <div class="card h-100 projet">
+                    <div class="card-body">
+                        <h2 class="card-title">Un serveur web sous Linux</h2>
+                        <p class="card-text">
+                        J'ai installé Ubuntu sur Windows, puis configuré le serveur web
+                        nginx pour héberger le site de mon équipe. J'ai créé un nom de
+                        domaine local et écrit un script qui met le site à jour en une
+                        seule commande.
+                        </p>
+                        <p class="technos">Linux Ubuntu - nginx - Bash</p>
+                        <a href="https://github.com/equipe-projet-final/projet-final" class="btn-solid theme-primary">Voir le projet</a>
+                    </div>
                 </div>
             </article>
 
-            <article class="lg:col-4 md:col-6 col-12 my-3 d-flex">
-                <div class="projet p-8">
-                    <h2>Le site dans Docker</h2>
-                    <p>
-                    J'ai mis le site de mon équipe dans un conteneur : j'ai écrit un
-                    Dockerfile, construit l'image puis lancé le conteneur pour
-                    afficher le site dans le navigateur.
-                    </p>
-                    <p class="technos">Docker - nginx - Ubuntu</p>
-                    <a href="#">Voir le projet</a>
+            <article class="lg:col-4 md:col-6 col-12 my-3">
+                <div class="card h-100 projet">
+                    <div class="card-body">
+                        <h2 class="card-title">Le site dans Docker</h2>
+                        <p class="card-text">
+                        J'ai mis le site de mon équipe dans un conteneur : j'ai écrit un
+                        Dockerfile, construit l'image puis lancé le conteneur pour
+                        afficher le site dans le navigateur.
+                        </p>
+                        <p class="technos">Docker - nginx - Ubuntu</p>
+                        <a href="https://github.com/equipe-projet-final/projet-final" class="btn-solid theme-primary">Voir le projet</a>
+                    </div>
                 </div>
             </article>
-
-            <article class="lg:col-4 md:col-6 col-12 my-3 d-flex">
-                <div class="projet p-8">
-                    <h2>Un morpion en langage C</h2>
-                    <p>
-                    Un jeu de morpion complet, jouable dans le terminal, à deux
-                    joueurs ou contre l'ordinateur. J'ai travaillé la logique du jeu :
-                    afficher la grille, vérifier les coups et trouver le gagnant.
-                    </p>
-                    <p class="technos">Langage C - Terminal</p>
-                    <a href="#">Voir le projet</a>
+        
+        <article class="lg:col-4 md:col-6 col-12 my-3">
+                <div class="card h-100 projet">
+                    <div class="card-body">
+                        <h2 class="card-title">Un morpion en langage C</h2>
+                        <p class="card-text">
+                        Un jeu de morpion complet, jouable dans le terminal, à deux
+                        joueurs ou contre l'ordinateur. J'ai travaillé la logique du jeu :
+                        afficher la grille, vérifier les coups et trouver le gagnant.
+                        </p>
+                        <p class="technos">Langage C - Terminal</p>
+                    </div>
                 </div>
             </article>
         </section>
+            
     </main>
 
     <footer>
