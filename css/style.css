@@ -4,6 +4,7 @@ img {
 }
 
 :root {
+    --bs-primary-base: #F26522;
     --principale: #F26522;
     --foncee: #3A1E14;
     --texte: #3A1E14;
@@ -222,13 +223,14 @@ form label {
     font-weight: 700;
 }
 
-form div {
+form .options div {
     display: flex;
     align-items: center;
     gap: 6px;
 }
 
-.options {
+form .options {
+    display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
@@ -245,7 +247,7 @@ textarea {
     border-radius: 18px;
 }
 
-form div input {
+form .options div input {
     padding: 0;
     margin: 0;
 }
