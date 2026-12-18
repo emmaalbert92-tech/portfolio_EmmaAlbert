@@ -64,38 +64,35 @@
                     <label for="email">Email</label>
                     <input type="email" name="email" id="email" required />
 
-                    <label for="age">Âge</label>
-                    <input type="number" name="age" id="age" min="18" max="99" />
-
-                    <p>Vous êtes intéressé par</p>
-                    <div class="options">
-                        <div>
-                            <input type="checkbox" name="besoin" id="formation" value="formation" />
-                            <label for="formation">Une formation</label>
-                        </div>
-                        <div>
-                            <input type="checkbox" name="besoin" id="developpement" value="developpement" />
-                            <label for="developpement">Du développement</label>
-                        </div>
-                        <div>
-                            <input type="checkbox" name="besoin" id="consulting" value="consulting" />
-                            <label for="consulting">Du consulting</label>
-                        </div>
-                    </div>
-
                     <p>Vous êtes</p>
                     <div class="options">
+                        <div>
+                            <input type="radio" name="statut" id="recruteur" value="recruteur" />
+                            <label for="recruteur">Recruteur ou entreprise</label>
+                        </div>
+                        <div>
+                            <input type="radio" name="statut" id="enseignant" value="enseignant" />
+                            <label for="enseignant">Enseignant</label>
+                        </div>
                         <div>
                             <input type="radio" name="statut" id="etudiant" value="etudiant" />
                             <label for="etudiant">Étudiant</label>
                         </div>
+                    </div>
+
+                    <p>Vous me contactez pour</p>
+                    <div class="options">
                         <div>
-                            <input type="radio" name="statut" id="salarie" value="salarie" />
-                            <label for="salarie">Salarié</label>
+                            <input type="checkbox" name="sujet" id="stage" value="stage" />
+                            <label for="stage">Un stage</label>
                         </div>
                         <div>
-                            <input type="radio" name="statut" id="chomeur" value="chomeur" />
-                            <label for="chomeur">Chômeur</label>
+                            <input type="checkbox" name="sujet" id="projet" value="projet" />
+                            <label for="projet">Un projet</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" name="sujet" id="question" value="question" />
+                            <label for="question">Une question</label>
                         </div>
                     </div>
 
